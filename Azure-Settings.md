@@ -28,10 +28,15 @@ to prepare login system of Jitwin, follow the below steps.
 - Add users or groups of login target  
 ![IMG000765-20220917-210418-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190855770-d3c0378b-35b8-4901-88b6-9c04140dc501.png)
 
-
-
-
-
+### 3. Set permission for GraphAPI
+- Open Jitwin application using [AAD]-->[App registrations]-->[Jitwin]  
+- Add permissions
+![IMG000767-20220917-214620-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857580-83c068bb-10fe-4afe-8cd6-9f08ce52900f.png)
+![IMG000769-20220917-214730-Request API permissions - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857616-2899bd03-d963-4ab8-8e51-f79194c2f78e.png)
+![IMG000771-20220917-214816-Request API permissions - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857643-1b6e78b7-b476-4b0e-86d1-142ae6a01f2f.png)
+- Add two permissions   ```User.ReadBasic.All``` and ```offline_access```  
+- Then confirm them in the below screen.  
+![IMG000773-20220917-215020-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857727-0e559058-7e81-422a-a631-3bfc139b7010.png)
 
 
 
