@@ -51,6 +51,9 @@ Depends on your AAD policy, it must be necessary to grant admin consent to permi
 ![IMG000779-20220917-220039-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190858177-018f5e4f-c8ad-4105-a5a4-9587ca953c0d.png)
 - Then, copy the client secret  
 ![IMG000781-20220917-220206-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190858305-9e61eeef-62d1-4463-91ed-35a0b26af779.png)
+- You need also copy tenant id and client id.  
+![IMG000783-20220917-220518-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190858468-9f48f350-c328-46e9-b1b1-217c9a6b411a.png)
+
 
 
 
