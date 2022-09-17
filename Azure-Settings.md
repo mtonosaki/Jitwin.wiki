@@ -4,7 +4,8 @@ to prepare login system of Jitwin, follow the below steps.
 1. Create a new application to AzureAD
 2. Assign users to Jitwin's AAD
 3. Set permission for GraphAPI
-4. Make a client secret
+4. Grant admin consent
+5. Make a client secret
 
 
 ***
@@ -37,6 +38,14 @@ to prepare login system of Jitwin, follow the below steps.
 - Add two permissions   ```User.ReadBasic.All``` and ```offline_access```  
 - Then confirm them in the below screen.  
 ![IMG000773-20220917-215020-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857727-0e559058-7e81-422a-a631-3bfc139b7010.png)
+
+### 4. Grant admin consent  
+Depends on your AAD policy, it must be necessary to grant admin consent to permissions.  
+![IMG000775-20220917-215517-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857913-aeb3fa64-9a15-4c89-908a-93ed79f4a729.png)
+　　　↓  
+![IMG000777-20220917-215706-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857993-e723aaec-319a-467c-9eb7-ad2c2b678336.png)
+
+
 
 
 
