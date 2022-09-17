@@ -42,9 +42,15 @@ to prepare login system of Jitwin, follow the below steps.
 ### 4. Grant admin consent  
 Depends on your AAD policy, it must be necessary to grant admin consent to permissions.  
 ![IMG000775-20220917-215517-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857913-aeb3fa64-9a15-4c89-908a-93ed79f4a729.png)
-　　　↓  
+　　　↓　↓　↓　    
 ![IMG000777-20220917-215706-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190857993-e723aaec-319a-467c-9eb7-ad2c2b678336.png)
 
+### 5. Make a client secret  
+- Open Jitwin application using [AAD]-->[App registrations]-->[Jitwin]  
+- and make a new client secret  
+![IMG000779-20220917-220039-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190858177-018f5e4f-c8ad-4105-a5a4-9587ca953c0d.png)
+- Then, copy the client secret  
+![IMG000781-20220917-220206-Jitwin - Microsoft Azure](https://user-images.githubusercontent.com/34669114/190858305-9e61eeef-62d1-4463-91ed-35a0b26af779.png)
 
 
 
