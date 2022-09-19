@@ -1,1 +1,1 @@
-# To bringing the best platform of knowledge cycle to its customers through its continuous digital transformation.
+# To bringing the best knowledge cycle to its customers through its innovative platform and continuous improvement.
