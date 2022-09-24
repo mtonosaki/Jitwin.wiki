@@ -4,7 +4,7 @@
 Just-in-time digital Twin platform  
 will support you all to study JIT modeling with VSM designer, JIT Simulator and IoT hub.  
 
-This logo is inspired by the concept of Jitwin.
+This logo says "Jitwin is a platform for realizing and continuously improving knowledge management".  
 The magenta color in the middle is the Jitwin platform, the lower part is real, the upper part is virtual space.
 
 Jitwin that draws out and expands the potential of people who utilize the knowledge of the lean process with her digital power.  
@@ -12,8 +12,6 @@ Jitwin that draws out and expands the potential of people who utilize the knowle
 - **When:** In the virtual realm, you use abstraction techniques to increase insight and discover concepts.  
 - **Then:** Realize the meaning of the concept in the real world and profit through apps with great UX and real world activities.  
 
-That is why, this logo says "Jitwin is a platform for realizing and continuously improving knowledge management".  
-   
 ```
 上のロゴは、Jitwinのコンセプトをイメージしています。
 中央のマゼンタ色はJitwinプラットフォームを、下方はリアル、上方はバーチャル空間
