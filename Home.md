@@ -1,3 +1,3 @@
-Welcome to the **Jitwin** wiki!
+Welcome to the **Jitwin** :tm: wiki!
 
-* [What is "Jitwin"](/mtonosaki/Jitwin/wiki/Logo)  
+* [What is Jitwin :tm:](/mtonosaki/Jitwin/wiki/Logo)  
