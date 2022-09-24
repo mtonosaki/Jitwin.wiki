@@ -12,7 +12,8 @@ Jitwin :tm: that draws out and expands the potential of people who utilize the k
 - **When:** In the virtual realm, you use abstraction techniques to increase insight and discover concepts.  
 - **Then:** Realize the meaning of the concept in the real world and profit through apps with great UX and real world activities.  
 
-```
+***
+
 上のロゴは、Jitwinのコンセプトをイメージしています。
 中央のマゼンタ色はJitwinプラットフォームを、下方はリアル、上方はバーチャル空間
 
@@ -21,4 +22,3 @@ Jitwin :tm: は リーンの知見を活用する人間の潜在能力を デジ
 そのバーチャル領域では、リアルによる時空の制約を超越した情報処理技術で 人間の洞察力を究極まで高めて形式知化
 その改善・改革案を 素晴らしいUXを持つサービスや、鍛えられたリーンオペレーションを通して、リアルをドライブする。
 こうした、ナレッジマネジメントを支援する プラットフォームである思いを込めたロゴとしています。
-```
