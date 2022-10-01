@@ -4,8 +4,8 @@
 Just-in-time digital Twin platform  
 will support you all to study JIT modeling with VSM designer, JIT Simulator and IoT hub.  
 
-This logo says "Jitwin is a platform for realizing and continuously improving knowledge management".  
-The magenta color in the middle is the Jitwin platform, the lower part is real, the upper part is virtual space.
+This logo says "Jitwin :tm: is a platform for realizing and continuously improving knowledge management".  
+The magenta color in the middle is the Jitwin :tm: platform, the lower part is real, the upper part is virtual space.
 
 Jitwin :tm: that draws out and expands the potential of people who utilize the knowledge of the lean process with her digital power.  
 - **Given:** Collect IoT big data generated in the real world. store the data in a virtual space while engraving the meaning of the process flow.  
@@ -14,8 +14,8 @@ Jitwin :tm: that draws out and expands the potential of people who utilize the k
 
 ***
 
-上のロゴは、Jitwinのコンセプトをイメージしています。
-中央のマゼンタ色はJitwinプラットフォームを、下方はリアル、上方はバーチャル空間
+上のロゴは、Jitwin :tm:のコンセプトをイメージしています。
+中央のマゼンタ色はJitwin :tm:プラットフォームを、下方はリアル、上方はバーチャル空間
 
 Jitwin :tm: は リーンの知見を活用する人間の潜在能力を デジタルで引き出し 拡張させるものです。つまり、
 リアルで生まれるIoTビッグデータを、リーンオペレーションの管理手法で意味づけしながらバーチャル空間に蓄積、
