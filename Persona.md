@@ -37,4 +37,4 @@
 | AGE | 47 | 
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
-| JOB TITLE | Software Engineer |
+| JOB TITLE | Agile Software Engineer |
