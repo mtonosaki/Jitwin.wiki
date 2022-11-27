@@ -22,3 +22,8 @@
 
 
 
+# Michael Tester  
+About Michael is a manager of DX company working with Sophie. 
+
+# Bill Gibson
+About Bill is a developer. He have joined to Jitwin :tm: github community.
