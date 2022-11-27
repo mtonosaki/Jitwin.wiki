@@ -23,9 +23,9 @@
 
 
 # Michael Tester  
-| ![image](https://user-images.githubusercontent.com/34669114/204116453-8bc66e17-cf98-4cad-8a51-2af5e0a46c1c.png) | _My mission is to help everyone on my team feel comfortable working with psychological safety._ |
+| ![image](https://user-images.githubusercontent.com/34669114/204116453-8bc66e17-cf98-4cad-8a51-2af5e0a46c1c.png) | _“People are enjoying their time with freely customized tools. Overall optimization, fair and sustainable use of the earth’s resources, psychological safety and nothing to fear.” It's the life I'm aiming for._ |
 |--------------|-----------|
-| JOB TITLE | Manager |
+| JOB TITLE | Technology Manager |
 | AGE | 42 | 
 | HOBBY | Taking Photos, Playing Music, Reading |
 | COMPANY | Reatal Inc. |
