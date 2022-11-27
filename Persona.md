@@ -23,6 +23,7 @@
 
 
 # Michael Tester  
+![image](https://user-images.githubusercontent.com/34669114/204116453-8bc66e17-cf98-4cad-8a51-2af5e0a46c1c.png)
 About Michael is a manager of DX company working with Sophie. 
 
 # Bill Gibson
