@@ -32,4 +32,9 @@
 
 
 # Bill Gibson
-About Bill is a developer. He have joined to Jitwin :tm: github community.
+| ![image](https://user-images.githubusercontent.com/34669114/204116750-f367a854-3eb1-4440-b9fc-dc3287a68599.png) | _My dream is to support many people so that they can efficiently drive the real world with the power of digital technology._ |
+|--------------|-----------|
+| AGE | 47 | 
+| COMPANY | Reatal Inc. |
+| DEMARTMENT | DX and Kaizen |
+| JOB TITLE | Software Engineer |
