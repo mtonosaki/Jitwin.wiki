@@ -27,16 +27,16 @@
 |--------------|-----------|
 | JOB TITLE | Manager |
 | AGE | 42 | 
-| HOBBY | Playing Golf |
+| HOBBY | Taking Photos, Playing Music, Reading |
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
 
 | | PERSONALITY |  |
 |--|--|--|
-| analytical | ----------O----- | creative |
-| busy | O--------------- | time rich |
-| messy | ---O------------ | organized |
-| independent | --------------O- | team player |
+| analytical | --------------O- | creative |
+| busy | -O-------------- | time rich |
+| messy | -------------O-- | organized |
+| independent | ---O------------ | team player |
 
 
 # Bill Gibson
@@ -44,13 +44,13 @@
 |--------------|-----------|
 | JOB TITLE | Agile Software Engineer |
 | AGE | 47 | 
-| HOBBY | Taking photos, Reading |
+| HOBBY | Cooking, Watching Movies |
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
 
 | | PERSONALITY |  |
 |--|--|--|
-| analytical | --------------O- | creative |
+| analytical | -O-------------- | creative |
 | busy | ------------O--- | time rich |
-| messy | ----------O----- | organized |
+| messy | --O------------- | organized |
 | independent | -----------O---- | team player |
