@@ -3,7 +3,7 @@
 |--------------|-----------|
 | JOB TITLE | Kaizen Specialist |
 | AGE | 29 | 
-| HOBBY | Travel |
+| HOBBY | Travel, Yoga |
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
 | STATUS | Single |
@@ -27,6 +27,7 @@
 |--------------|-----------|
 | JOB TITLE | Manager |
 | AGE | 42 | 
+| HOBBY | Playing Golf |
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
 
@@ -43,6 +44,7 @@
 |--------------|-----------|
 | JOB TITLE | Agile Software Engineer |
 | AGE | 47 | 
+| HOBBY | Taking photos, Reading |
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
 
