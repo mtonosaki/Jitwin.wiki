@@ -34,7 +34,7 @@
 |--|--|--|
 | analytical | ----------O----- | creative |
 | busy | O--------------- | time rich |
-| messy | -------------O-- | organized |
+| messy | ---O------------ | organized |
 | independent | --------------O- | team player |
 
 
@@ -50,5 +50,5 @@
 |--|--|--|
 | analytical | --------------O- | creative |
 | busy | ------------O--- | time rich |
-| messy | -------O-------- | organized |
+| messy | ----------O----- | organized |
 | independent | -----------O---- | team player |
