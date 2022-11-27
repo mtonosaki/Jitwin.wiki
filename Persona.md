@@ -30,6 +30,13 @@
 | DEMARTMENT | DX and Kaizen |
 | JOB TITLE | Manager |
 
+| | PERSONALITY |  |
+|--|--|--|
+| analytical | ----------O----- | creative |
+| busy | O--------------- | time rich |
+| messy | -------------O-- | organized |
+| independent | --------------O- | team player |
+
 
 # Bill Gibson
 | ![image](https://user-images.githubusercontent.com/34669114/204116750-f367a854-3eb1-4440-b9fc-dc3287a68599.png) | _My dream is to support many people so that they can efficiently drive the real world with the power of digital technology._ |
@@ -38,3 +45,10 @@
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
 | JOB TITLE | Agile Software Engineer |
+
+| | PERSONALITY |  |
+|--|--|--|
+| analytical | -------------O-- | creative |
+| busy | ------------O--- | time rich |
+| messy | --O------------- | organized |
+| independent | -----------O---- | team player |
