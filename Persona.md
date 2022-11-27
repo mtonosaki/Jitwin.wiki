@@ -3,7 +3,7 @@
 |--------------|-----------|
 | JOB TITLE | Kaizen Specialist |
 | AGE | 29 | 
-| HOBBY | Travel, Yoga |
+| HOBBY | Traveling |
 | COMPANY | Reatal Inc. |
 | DEMARTMENT | DX and Kaizen |
 | STATUS | Single |
