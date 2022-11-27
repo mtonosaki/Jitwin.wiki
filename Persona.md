@@ -23,7 +23,7 @@
 
 
 # Michael Tester  
-| ![image](https://user-images.githubusercontent.com/34669114/204116453-8bc66e17-cf98-4cad-8a51-2af5e0a46c1c.png) | _About Michael is a manager of DX company working with Sophie. _ |
+| ![image](https://user-images.githubusercontent.com/34669114/204116453-8bc66e17-cf98-4cad-8a51-2af5e0a46c1c.png) | _My mission is to help everyone on my team feel comfortable working with psychological safety._ |
 |--------------|-----------|
 | AGE | 42 | 
 | COMPANY | Reatal Inc. |
