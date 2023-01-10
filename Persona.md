@@ -15,15 +15,15 @@
 
 | | PERSONALITY |  |
 |--|--|--|
-| analytical | ----O----------- | creative |
-| busy | --O------------- | time rich |
-| messy | ------O--------- | organized |
-| independent | ----------O----- | team player |
+| analytical | ---O---------- | creative |
+| busy | -O------------ | time rich |
+| messy | -----O-------- | organized |
+| independent | ---------O---- | team player |
 
 
 
 # Michael Tester  
-| ![image](https://user-images.githubusercontent.com/34669114/204116453-8bc66e17-cf98-4cad-8a51-2af5e0a46c1c.png) | _“People are enjoying their time with freely customized tools. Overall optimization, fair and sustainable use of the earth’s resources, psychological safety and nothing to fear.” It's the life I'm aiming for._ |
+| ![image](https://user-images.githubusercontent.com/34669114/204116453-8bc66e17-cf98-4cad-8a51-2af5e0a46c1c.png) | _“People are enjoying their time with freely customized tools. Overall optimization, fair and sustainable use of the earth’s resources, psychological safety and nothing to fear.” That's the life I'm aiming for._ |
 |--------------|-----------|
 | JOB TITLE | Technology Manager |
 | AGE | 42 | 
@@ -33,10 +33,10 @@
 
 | | PERSONALITY |  |
 |--|--|--|
-| analytical | --------------O- | creative |
-| busy | -O-------------- | time rich |
-| messy | -------------O-- | organized |
-| independent | ---O------------ | team player |
+| analytical | ------------O- | creative |
+| busy | -O------------ | time rich |
+| messy | -----------O-- | organized |
+| independent | --O----------- | team player |
 
 
 # Bill Gibson
@@ -50,7 +50,7 @@
 
 | | PERSONALITY |  |
 |--|--|--|
-| analytical | -O-------------- | creative |
-| busy | ------------O--- | time rich |
-| messy | --O------------- | organized |
-| independent | -----------O---- | team player |
+| analytical | -O------------ | creative |
+| busy | -----------O-- | time rich |
+| messy | --O----------- | organized |
+| independent | ---------O---- | team player |
